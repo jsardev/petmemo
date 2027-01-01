@@ -27,4 +27,3 @@ dist-ssr
 .env
 .eslintcache
 .vercel
-.kata.local.toml
